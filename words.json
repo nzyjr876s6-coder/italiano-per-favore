@@ -1,0 +1,1717 @@
+[
+  {
+    "id": "it0001",
+    "de": "hallo",
+    "it": "ciao",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0002",
+    "de": "guten Morgen",
+    "it": "buongiorno",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0003",
+    "de": "guten Abend",
+    "it": "buonasera",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0004",
+    "de": "gute Nacht",
+    "it": "buonanotte",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0005",
+    "de": "auf Wiedersehen",
+    "it": "arrivederci",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0006",
+    "de": "bis bald",
+    "it": "a presto",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0007",
+    "de": "bitte",
+    "it": "per favore",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0008",
+    "de": "danke",
+    "it": "grazie",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0009",
+    "de": "vielen Dank",
+    "it": "grazie mille",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0010",
+    "de": "gern geschehen",
+    "it": "prego",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0011",
+    "de": "Entschuldigung",
+    "it": "scusa",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0012",
+    "de": "Entschuldigen Sie",
+    "it": "mi scusi",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0013",
+    "de": "ja",
+    "it": "sì",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0014",
+    "de": "nein",
+    "it": "no",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0015",
+    "de": "vielleicht",
+    "it": "forse",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0016",
+    "de": "natürlich",
+    "it": "certo",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0017",
+    "de": "willkommen",
+    "it": "benvenuto",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0018",
+    "de": "wie geht's?",
+    "it": "come stai?",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0019",
+    "de": "gut",
+    "it": "bene",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0020",
+    "de": "sehr gut",
+    "it": "molto bene",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0021",
+    "de": "schlecht",
+    "it": "male",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0022",
+    "de": "bis morgen",
+    "it": "a domani",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0023",
+    "de": "auf Wiedersehen (informell)",
+    "it": "ciao",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0024",
+    "de": "kein Problem",
+    "it": "nessun problema",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0025",
+    "de": "ich verstehe nicht",
+    "it": "non capisco",
+    "lesson": "01 · Hallo & Höflichkeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0026",
+    "de": "ich",
+    "it": "io",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0027",
+    "de": "du",
+    "it": "tu",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0028",
+    "de": "er",
+    "it": "lui",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0029",
+    "de": "sie (Singular)",
+    "it": "lei",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0030",
+    "de": "wir",
+    "it": "noi",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0031",
+    "de": "ihr",
+    "it": "voi",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0032",
+    "de": "sie (Plural)",
+    "it": "loro",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0033",
+    "de": "der Mann",
+    "it": "l'uomo",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0034",
+    "de": "die Frau",
+    "it": "la donna",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0035",
+    "de": "das Kind",
+    "it": "il bambino",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0036",
+    "de": "das Mädchen",
+    "it": "la bambina",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0037",
+    "de": "die Mutter",
+    "it": "la madre",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0038",
+    "de": "der Vater",
+    "it": "il padre",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0039",
+    "de": "die Eltern",
+    "it": "i genitori",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0040",
+    "de": "die Schwester",
+    "it": "la sorella",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0041",
+    "de": "der Bruder",
+    "it": "il fratello",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0042",
+    "de": "die Großmutter",
+    "it": "la nonna",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0043",
+    "de": "der Großvater",
+    "it": "il nonno",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0044",
+    "de": "die Tochter",
+    "it": "la figlia",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0045",
+    "de": "der Sohn",
+    "it": "il figlio",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0046",
+    "de": "die Familie",
+    "it": "la famiglia",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0047",
+    "de": "der Freund",
+    "it": "l'amico",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0048",
+    "de": "die Freundin",
+    "it": "l'amica",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0049",
+    "de": "der Name",
+    "it": "il nome",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0050",
+    "de": "die Person",
+    "it": "la persona",
+    "lesson": "02 · Menschen & Familie",
+    "level": "A1"
+  },
+  {
+    "id": "it0051",
+    "de": "eins",
+    "it": "uno",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0052",
+    "de": "zwei",
+    "it": "due",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0053",
+    "de": "drei",
+    "it": "tre",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0054",
+    "de": "vier",
+    "it": "quattro",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0055",
+    "de": "fünf",
+    "it": "cinque",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0056",
+    "de": "sechs",
+    "it": "sei",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0057",
+    "de": "sieben",
+    "it": "sette",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0058",
+    "de": "acht",
+    "it": "otto",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0059",
+    "de": "neun",
+    "it": "nove",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0060",
+    "de": "zehn",
+    "it": "dieci",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0061",
+    "de": "elf",
+    "it": "undici",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0062",
+    "de": "zwölf",
+    "it": "dodici",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0063",
+    "de": "zwanzig",
+    "it": "venti",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0064",
+    "de": "dreißig",
+    "it": "trenta",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0065",
+    "de": "hundert",
+    "it": "cento",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0066",
+    "de": "heute",
+    "it": "oggi",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0067",
+    "de": "morgen",
+    "it": "domani",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0068",
+    "de": "gestern",
+    "it": "ieri",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0069",
+    "de": "jetzt",
+    "it": "adesso",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0070",
+    "de": "später",
+    "it": "più tardi",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0071",
+    "de": "früh",
+    "it": "presto",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0072",
+    "de": "der Tag",
+    "it": "il giorno",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0073",
+    "de": "die Woche",
+    "it": "la settimana",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0074",
+    "de": "der Monat",
+    "it": "il mese",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0075",
+    "de": "das Jahr",
+    "it": "l'anno",
+    "lesson": "03 · Zahlen & Zeit",
+    "level": "A1"
+  },
+  {
+    "id": "it0076",
+    "de": "das Wasser",
+    "it": "l'acqua",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0077",
+    "de": "der Kaffee",
+    "it": "il caffè",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0078",
+    "de": "der Tee",
+    "it": "il tè",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0079",
+    "de": "die Milch",
+    "it": "il latte",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0080",
+    "de": "das Brot",
+    "it": "il pane",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0081",
+    "de": "der Käse",
+    "it": "il formaggio",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0082",
+    "de": "die Butter",
+    "it": "il burro",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0083",
+    "de": "das Ei",
+    "it": "l'uovo",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0084",
+    "de": "das Gemüse",
+    "it": "la verdura",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0085",
+    "de": "das Obst",
+    "it": "la frutta",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0086",
+    "de": "der Apfel",
+    "it": "la mela",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0087",
+    "de": "die Banane",
+    "it": "la banana",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0088",
+    "de": "die Orange",
+    "it": "l'arancia",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0089",
+    "de": "die Tomate",
+    "it": "il pomodoro",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0090",
+    "de": "die Kartoffel",
+    "it": "la patata",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0091",
+    "de": "der Reis",
+    "it": "il riso",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0092",
+    "de": "die Nudeln",
+    "it": "la pasta",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0093",
+    "de": "die Pizza",
+    "it": "la pizza",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0094",
+    "de": "das Fleisch",
+    "it": "la carne",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0095",
+    "de": "der Fisch",
+    "it": "il pesce",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0096",
+    "de": "das Salz",
+    "it": "il sale",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0097",
+    "de": "der Zucker",
+    "it": "lo zucchero",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0098",
+    "de": "das Frühstück",
+    "it": "la colazione",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0099",
+    "de": "das Mittagessen",
+    "it": "il pranzo",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0100",
+    "de": "das Abendessen",
+    "it": "la cena",
+    "lesson": "04 · Essen & Trinken",
+    "level": "A1"
+  },
+  {
+    "id": "it0101",
+    "de": "das Haus",
+    "it": "la casa",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0102",
+    "de": "die Wohnung",
+    "it": "l'appartamento",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0103",
+    "de": "das Zimmer",
+    "it": "la stanza",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0104",
+    "de": "die Küche",
+    "it": "la cucina",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0105",
+    "de": "das Badezimmer",
+    "it": "il bagno",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0106",
+    "de": "das Schlafzimmer",
+    "it": "la camera da letto",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0107",
+    "de": "das Bett",
+    "it": "il letto",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0108",
+    "de": "der Tisch",
+    "it": "il tavolo",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0109",
+    "de": "der Stuhl",
+    "it": "la sedia",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0110",
+    "de": "die Tür",
+    "it": "la porta",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0111",
+    "de": "das Fenster",
+    "it": "la finestra",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0112",
+    "de": "der Schlüssel",
+    "it": "la chiave",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0113",
+    "de": "die Tasche",
+    "it": "la borsa",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0114",
+    "de": "das Telefon",
+    "it": "il telefono",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0115",
+    "de": "das Buch",
+    "it": "il libro",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0116",
+    "de": "die Zeitung",
+    "it": "il giornale",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0117",
+    "de": "die Lampe",
+    "it": "la lampada",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0118",
+    "de": "die Uhr",
+    "it": "l'orologio",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0119",
+    "de": "das Geld",
+    "it": "i soldi",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0120",
+    "de": "die Arbeit",
+    "it": "il lavoro",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0121",
+    "de": "der Laden",
+    "it": "il negozio",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0122",
+    "de": "die Straße",
+    "it": "la strada",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0123",
+    "de": "das Auto",
+    "it": "la macchina",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0124",
+    "de": "der Zug",
+    "it": "il treno",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0125",
+    "de": "der Bus",
+    "it": "l'autobus",
+    "lesson": "05 · Haus & Alltag",
+    "level": "A1"
+  },
+  {
+    "id": "it0126",
+    "de": "die Stadt",
+    "it": "la città",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0127",
+    "de": "das Dorf",
+    "it": "il paese",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0128",
+    "de": "das Land",
+    "it": "il paese",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0129",
+    "de": "Italien",
+    "it": "l'Italia",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0130",
+    "de": "Deutschland",
+    "it": "la Germania",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0131",
+    "de": "die Reise",
+    "it": "il viaggio",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0132",
+    "de": "der Urlaub",
+    "it": "la vacanza",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0133",
+    "de": "der Bahnhof",
+    "it": "la stazione",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0134",
+    "de": "der Flughafen",
+    "it": "l'aeroporto",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0135",
+    "de": "das Flugzeug",
+    "it": "l'aereo",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0136",
+    "de": "das Hotel",
+    "it": "l'albergo",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0137",
+    "de": "das Restaurant",
+    "it": "il ristorante",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0138",
+    "de": "das Museum",
+    "it": "il museo",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0139",
+    "de": "das Ticket",
+    "it": "il biglietto",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0140",
+    "de": "die Karte (Landkarte)",
+    "it": "la mappa",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0141",
+    "de": "links",
+    "it": "a sinistra",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0142",
+    "de": "rechts",
+    "it": "a destra",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0143",
+    "de": "geradeaus",
+    "it": "dritto",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0144",
+    "de": "hier",
+    "it": "qui",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0145",
+    "de": "dort",
+    "it": "lì",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0146",
+    "de": "nah",
+    "it": "vicino",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0147",
+    "de": "weit",
+    "it": "lontano",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0148",
+    "de": "wo?",
+    "it": "dove?",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0149",
+    "de": "wann?",
+    "it": "quando?",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0150",
+    "de": "wie viel kostet das?",
+    "it": "quanto costa?",
+    "lesson": "06 · Reisen & Orientierung",
+    "level": "A1"
+  },
+  {
+    "id": "it0151",
+    "de": "sein",
+    "it": "essere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0152",
+    "de": "haben",
+    "it": "avere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0153",
+    "de": "gehen",
+    "it": "andare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0154",
+    "de": "kommen",
+    "it": "venire",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0155",
+    "de": "machen",
+    "it": "fare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0156",
+    "de": "sagen",
+    "it": "dire",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0157",
+    "de": "sprechen",
+    "it": "parlare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0158",
+    "de": "verstehen",
+    "it": "capire",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0159",
+    "de": "wissen",
+    "it": "sapere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0160",
+    "de": "kennen",
+    "it": "conoscere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0161",
+    "de": "sehen",
+    "it": "vedere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0162",
+    "de": "hören",
+    "it": "sentire",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0163",
+    "de": "essen",
+    "it": "mangiare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0164",
+    "de": "trinken",
+    "it": "bere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0165",
+    "de": "schlafen",
+    "it": "dormire",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0166",
+    "de": "lesen",
+    "it": "leggere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0167",
+    "de": "schreiben",
+    "it": "scrivere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0168",
+    "de": "lernen",
+    "it": "imparare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0169",
+    "de": "arbeiten",
+    "it": "lavorare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0170",
+    "de": "kaufen",
+    "it": "comprare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0171",
+    "de": "bezahlen",
+    "it": "pagare",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0172",
+    "de": "wollen",
+    "it": "volere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0173",
+    "de": "können",
+    "it": "potere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0174",
+    "de": "müssen",
+    "it": "dovere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0175",
+    "de": "mögen",
+    "it": "piacere",
+    "lesson": "07 · Häufige Verben",
+    "level": "A1"
+  },
+  {
+    "id": "it0176",
+    "de": "groß",
+    "it": "grande",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0177",
+    "de": "klein",
+    "it": "piccolo",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0178",
+    "de": "neu",
+    "it": "nuovo",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0179",
+    "de": "alt (Gegenstand)",
+    "it": "vecchio",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0180",
+    "de": "jung",
+    "it": "giovane",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0181",
+    "de": "schön",
+    "it": "bello",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0182",
+    "de": "hässlich",
+    "it": "brutto",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0183",
+    "de": "gut",
+    "it": "buono",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0184",
+    "de": "schlecht",
+    "it": "cattivo",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0185",
+    "de": "leicht",
+    "it": "facile",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0186",
+    "de": "schwierig",
+    "it": "difficile",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0187",
+    "de": "schnell",
+    "it": "veloce",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0188",
+    "de": "langsam",
+    "it": "lento",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0189",
+    "de": "heiß",
+    "it": "caldo",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0190",
+    "de": "kalt",
+    "it": "freddo",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0191",
+    "de": "müde",
+    "it": "stanco",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0192",
+    "de": "glücklich",
+    "it": "felice",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0193",
+    "de": "traurig",
+    "it": "triste",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0194",
+    "de": "krank",
+    "it": "malato",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0195",
+    "de": "hungrig",
+    "it": "affamato",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0196",
+    "de": "durstig",
+    "it": "assetato",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0197",
+    "de": "interessant",
+    "it": "interessante",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0198",
+    "de": "teuer",
+    "it": "costoso",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0199",
+    "de": "billig",
+    "it": "economico",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0200",
+    "de": "wichtig",
+    "it": "importante",
+    "lesson": "08 · Beschreiben & Gefühle",
+    "level": "A1"
+  },
+  {
+    "id": "it0201",
+    "de": "Ich heiße Anna.",
+    "it": "Mi chiamo Anna.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0202",
+    "de": "Ich bin Deutsche.",
+    "it": "Sono tedesca.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0203",
+    "de": "Ich lerne Italienisch.",
+    "it": "Studio l'italiano.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0204",
+    "de": "Ich spreche ein bisschen Italienisch.",
+    "it": "Parlo un po' d'italiano.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0205",
+    "de": "Sprechen Sie Deutsch?",
+    "it": "Parla tedesco?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0206",
+    "de": "Wie heißt du?",
+    "it": "Come ti chiami?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0207",
+    "de": "Wo wohnst du?",
+    "it": "Dove abiti?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0208",
+    "de": "Ich wohne in Deutschland.",
+    "it": "Abito in Germania.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0209",
+    "de": "Ich hätte gern einen Kaffee.",
+    "it": "Vorrei un caffè.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0210",
+    "de": "Die Rechnung, bitte.",
+    "it": "Il conto, per favore.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0211",
+    "de": "Wo ist die Toilette?",
+    "it": "Dov'è il bagno?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0212",
+    "de": "Wie spät ist es?",
+    "it": "Che ore sono?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0213",
+    "de": "Ich habe Hunger.",
+    "it": "Ho fame.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0214",
+    "de": "Ich habe Durst.",
+    "it": "Ho sete.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0215",
+    "de": "Ich bin müde.",
+    "it": "Sono stanca.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0216",
+    "de": "Mir geht es gut.",
+    "it": "Sto bene.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0217",
+    "de": "Ich weiß es nicht.",
+    "it": "Non lo so.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0218",
+    "de": "Bitte langsamer.",
+    "it": "Più lentamente, per favore.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0219",
+    "de": "Können Sie das wiederholen?",
+    "it": "Può ripetere?",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0220",
+    "de": "Das gefällt mir.",
+    "it": "Mi piace.",
+    "lesson": "09 · Alltagssätze",
+    "level": "A1"
+  },
+  {
+    "id": "it0221",
+    "de": "normalerweise",
+    "it": "di solito",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0222",
+    "de": "manchmal",
+    "it": "a volte",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0223",
+    "de": "immer",
+    "it": "sempre",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0224",
+    "de": "nie",
+    "it": "mai",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0225",
+    "de": "oft",
+    "it": "spesso",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0226",
+    "de": "schon",
+    "it": "già",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0227",
+    "de": "noch",
+    "it": "ancora",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0228",
+    "de": "weil",
+    "it": "perché",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0229",
+    "de": "aber",
+    "it": "ma",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0230",
+    "de": "deshalb",
+    "it": "perciò",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0231",
+    "de": "trotzdem",
+    "it": "comunque",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0232",
+    "de": "während",
+    "it": "mentre",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0233",
+    "de": "bevor",
+    "it": "prima di",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0234",
+    "de": "nachdem",
+    "it": "dopo che",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0235",
+    "de": "zusammen",
+    "it": "insieme",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0236",
+    "de": "allein",
+    "it": "da solo",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0237",
+    "de": "die Meinung",
+    "it": "l'opinione",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0238",
+    "de": "die Möglichkeit",
+    "it": "la possibilità",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0239",
+    "de": "die Erfahrung",
+    "it": "l'esperienza",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0240",
+    "de": "die Entscheidung",
+    "it": "la decisione",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0241",
+    "de": "das Problem",
+    "it": "il problema",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0242",
+    "de": "die Lösung",
+    "it": "la soluzione",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0243",
+    "de": "hoffen",
+    "it": "sperare",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0244",
+    "de": "vergessen",
+    "it": "dimenticare",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  },
+  {
+    "id": "it0245",
+    "de": "sich erinnern",
+    "it": "ricordarsi",
+    "lesson": "10 · Nächster Schritt (A2)",
+    "level": "A2"
+  }
+]
