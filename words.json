@@ -1,7 +1,7 @@
 [
   {
     "id": "it0001",
-    "de": "hallo",
+    "de": "hallo (informell)",
     "it": "ciao",
     "lesson": "01 · Hallo & Höflichkeit",
     "level": "A1"
@@ -127,7 +127,7 @@
   },
   {
     "id": "it0019",
-    "de": "gut",
+    "de": "gut (Adverb: mir geht es gut)",
     "it": "bene",
     "lesson": "01 · Hallo & Höflichkeit",
     "level": "A1"
@@ -141,7 +141,7 @@
   },
   {
     "id": "it0021",
-    "de": "schlecht",
+    "de": "schlecht (Adverb: mir geht es schlecht)",
     "it": "male",
     "lesson": "01 · Hallo & Höflichkeit",
     "level": "A1"
@@ -883,14 +883,14 @@
   },
   {
     "id": "it0127",
-    "de": "das Dorf",
+    "de": "das Dorf (kleiner Ort)",
     "it": "il paese",
     "lesson": "06 · Reisen & Orientierung",
     "level": "A1"
   },
   {
     "id": "it0128",
-    "de": "das Land",
+    "de": "das Land (Staat)",
     "it": "il paese",
     "lesson": "06 · Reisen & Orientierung",
     "level": "A1"
@@ -1275,14 +1275,14 @@
   },
   {
     "id": "it0183",
-    "de": "gut",
+    "de": "gut (Adjektiv: ein gutes Essen)",
     "it": "buono",
     "lesson": "08 · Beschreiben & Gefühle",
     "level": "A1"
   },
   {
     "id": "it0184",
-    "de": "schlecht",
+    "de": "schlecht (Adjektiv: ein schlechter Tag)",
     "it": "cattivo",
     "lesson": "08 · Beschreiben & Gefühle",
     "level": "A1"
@@ -1359,14 +1359,14 @@
   },
   {
     "id": "it0195",
-    "de": "hungrig",
+    "de": "hungrig (Alltag meist: ho fame)",
     "it": "affamato",
     "lesson": "08 · Beschreiben & Gefühle",
     "level": "A1"
   },
   {
     "id": "it0196",
-    "de": "durstig",
+    "de": "durstig (Alltag meist: ho sete)",
     "it": "assetato",
     "lesson": "08 · Beschreiben & Gefühle",
     "level": "A1"
@@ -1625,7 +1625,7 @@
   },
   {
     "id": "it0233",
-    "de": "bevor",
+    "de": "bevor / vor (+ Nomen oder Infinitiv)",
     "it": "prima di",
     "lesson": "10 · Nächster Schritt (A2)",
     "level": "A2"
